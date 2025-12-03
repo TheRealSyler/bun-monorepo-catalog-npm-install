@@ -1,0 +1,20 @@
+{
+  "name": "bun-monorepo-catalog-npm-install",
+  "module": "index.ts",
+  "type": "module",
+  "workspaces": {
+    "packages": [
+      "packages/*"
+    ],
+    "catalog": {
+      "@company/a": "npm:@company/differentPackage@0.0.1"
+    }
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

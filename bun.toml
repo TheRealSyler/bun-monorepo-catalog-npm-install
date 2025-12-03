@@ -1,0 +1,2 @@
+[install.scopes]
+"@company" = { token = "$NPM_AUTH_TOKEN", url = "https://npm.pkg.github.com" }
